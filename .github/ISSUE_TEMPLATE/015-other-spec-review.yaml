@@ -1,8 +1,7 @@
-name: Browser implementation pre-launch review
+name: Requester-driven review
 description: >
-  If you're considering shipping a feature
-  without a Working Group's endorsement.
-title: "Browser Implementation Review: "
+  If you're a browser implementer seeking architectural feedback before shipping a feature.
+title: "Requester-driven review: "
 labels:
   - "Progress: untriaged"
   - "Review type: later review"
